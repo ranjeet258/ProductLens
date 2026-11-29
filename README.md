@@ -16,7 +16,7 @@ entirely in the browser (ONNX Runtime Web), so queries and photos never leave th
 * **Live app:** [huggingface.co/spaces/ranjeet258/ProductLens](https://huggingface.co/spaces/ranjeet258/ProductLens)
 * **ONNX models:** [huggingface.co/ranjeet258/ProductLens-onnx](https://huggingface.co/ranjeet258/ProductLens-onnx)
 * **Dataset:** [Amazon Berkeley Objects](https://amazon-berkeley-objects.s3.amazonaws.com/index.html) (CC BY 4.0)
-https://github.com/user-attachments/assets/f78e0893-1fca-4bd6-b40a-3e3ff8387921
+* **https://github.com/user-attachments/assets/f78e0893-1fca-4bd6-b40a-3e3ff8387921
 
 ## Results (ABO held-out test split, Recall@K)
 
