@@ -1,3 +1,6 @@
+
+
+
 # ProductLens (OpenCLIP ViT-B/32 | Contrastive fine-tuning on ABO | FAISS IVF-PQ | ONNX INT8 | FastAPI + Browser)
 
 ProductLens finds products in the Amazon Berkeley Objects (ABO) catalog from a text description
@@ -10,11 +13,10 @@ entirely in the browser (ONNX Runtime Web), so queries and photos never leave th
 > ProductLens is a retrieval system built on a public research dataset. It is not a store: no products are sold and no prices are shown.
 
 ## Demo
-
 * **Live app:** [huggingface.co/spaces/ranjeet258/ProductLens](https://huggingface.co/spaces/ranjeet258/ProductLens)
 * **ONNX models:** [huggingface.co/ranjeet258/ProductLens-onnx](https://huggingface.co/ranjeet258/ProductLens-onnx)
 * **Dataset:** [Amazon Berkeley Objects](https://amazon-berkeley-objects.s3.amazonaws.com/index.html) (CC BY 4.0)
-
+* <video src="https://github.com/user-attachments/assets/f78e0893-1fca-4bd6-b40a-3e3ff8387921" controls width="720"></video>
 ## Results (ABO held-out test split, Recall@K)
 
 | Metric | Zero-shot CLIP | ProductLens |
